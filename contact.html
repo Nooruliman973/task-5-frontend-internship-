@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <title>Contact</title>
+</head>
+<body>
+
+<!-- NAVBAR COPY HERE -->
+ <header>
+  <nav class="navbar">
+    <div class="logo">MyWebsite</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+
+<section class="contact-section fade-in">
+  <h2>Contact Us</h2>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+
+    <button type="submit" class="btn">Send Message</button>
+    <p id="formMsg"></p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 MyWebsite – All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
